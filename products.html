@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greenden | Products</title>
+  <link rel="stylesheet" href="./dist/output.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .mesh-bg {
+      background-image:
+        radial-gradient(circle at 10% 20%, rgba(178, 228, 203, 0.28), transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(123, 189, 156, 0.2), transparent 35%),
+        linear-gradient(180deg, #f8fff9 0%, #eef8f1 100%);
+    }
+  </style>
+</head>
+<body class="mesh-bg min-h-screen font-body text-moss antialiased">
+  <header class="mx-auto max-w-6xl px-4 pt-6 sm:px-6 lg:px-8">
+    <nav class="rounded-2xl border border-emerald-100/80 bg-white/90 px-4 py-3 shadow-card backdrop-blur-sm sm:px-6">
+      <div class="flex items-center justify-between gap-4">
+        <a href="index.html" class="font-heading text-xl font-semibold tracking-wide">Greenden</a>
+        <div class="hidden items-center gap-8 text-sm font-semibold md:flex">
+          <a href="index.html" class="transition hover:text-fern">Home</a>
+          <a href="products.html" class="text-fern">Products</a>
+          <a href="contact.html" class="transition hover:text-fern">Contact</a>
+        </div>
+        <a href="contact.html" class="hidden rounded-full bg-moss px-4 py-2 text-sm font-semibold text-white transition hover:bg-fern md:inline-block">Get Help</a>
+        <details class="md:hidden">
+          <summary class="cursor-pointer list-none rounded-full bg-moss px-4 py-2 text-sm font-semibold text-white">Menu</summary>
+          <div class="mt-3 space-y-2 rounded-xl border border-emerald-100 bg-white p-3 text-sm font-semibold shadow-card">
+            <a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-mint">Home</a>
+            <a href="products.html" class="block rounded-lg bg-mint px-3 py-2 text-fern">Products</a>
+            <a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-mint">Contact</a>
+          </div>
+        </details>
+      </div>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 pb-20 pt-12 sm:px-6 lg:px-8">
+    <section class="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div class="space-y-3">
+        <p class="text-xs font-semibold uppercase tracking-[0.24em] text-fern">Greenden Collection</p>
+        <h1 class="font-heading text-3xl font-bold sm:text-4xl">Plant-inspired products for every learning layout</h1>
+        <p class="max-w-2xl text-base text-moss/80">This page demonstrates responsive card grids using Tailwind utilities. Resize your viewport to see spacing, columns, and typography adjust smoothly across devices.</p>
+      </div>
+      <span class="inline-flex rounded-full border border-emerald-200 bg-white px-4 py-2 text-sm font-semibold text-fern">12 curated items</span>
+    </section>
+
+    <section class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="group overflow-hidden rounded-3xl border border-emerald-100 bg-white shadow-card transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="h-44 bg-gradient-to-br from-emerald-100 via-mint to-emerald-200"></div>
+        <div class="space-y-3 p-5">
+          <h2 class="font-heading text-xl font-semibold">Forest Desk Plant</h2>
+          <p class="text-sm leading-relaxed text-moss/75">A compact indoor plant concept perfect for modern workspaces and student desks.</p>
+          <div class="flex items-center justify-between">
+            <span class="text-lg font-bold text-fern">$18</span>
+            <button class="rounded-full border border-emerald-200 px-4 py-1.5 text-sm font-semibold transition group-hover:border-fern group-hover:text-fern">Add</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="group overflow-hidden rounded-3xl border border-emerald-100 bg-white shadow-card transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="h-44 bg-gradient-to-br from-lime-100 via-emerald-100 to-mint"></div>
+        <div class="space-y-3 p-5">
+          <h2 class="font-heading text-xl font-semibold">Stone Pot Series</h2>
+          <p class="text-sm leading-relaxed text-moss/75">Minimal ceramic-style pots for layout practice with cards, spacing, and product metadata.</p>
+          <div class="flex items-center justify-between">
+            <span class="text-lg font-bold text-fern">$24</span>
+            <button class="rounded-full border border-emerald-200 px-4 py-1.5 text-sm font-semibold transition group-hover:border-fern group-hover:text-fern">Add</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="group overflow-hidden rounded-3xl border border-emerald-100 bg-white shadow-card transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="h-44 bg-gradient-to-br from-emerald-200 via-green-100 to-mint"></div>
+        <div class="space-y-3 p-5">
+          <h2 class="font-heading text-xl font-semibold">Urban Jungle Kit</h2>
+          <p class="text-sm leading-relaxed text-moss/75">A starter pack of plant-themed assets ideal for showcasing responsive product pages.</p>
+          <div class="flex items-center justify-between">
+            <span class="text-lg font-bold text-fern">$39</span>
+            <button class="rounded-full border border-emerald-200 px-4 py-1.5 text-sm font-semibold transition group-hover:border-fern group-hover:text-fern">Add</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="border-t border-emerald-100 bg-white/85">
+    <div class="mx-auto max-w-6xl px-4 py-5 text-sm text-moss/75 sm:px-6 lg:px-8">
+      Built with HTML and Tailwind CSS for real-world responsive practice.
+    </div>
+  </footer>
+</body>
+</html>

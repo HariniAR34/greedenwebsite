@@ -1,0 +1,18 @@
+{
+  "name": "greenden",
+  "version": "1.0.0",
+  "description": "Greenden is a responsive multi-page website built using HTML and Tailwind CSS. It is designed as a practical learning project that helps students understand real-world layout structure, utility-first styling, and responsive design patterns.",
+  "main": "index.js",
+  "scripts": {
+    "build-css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "watch-css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

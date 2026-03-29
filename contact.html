@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greenden | Contact</title>
+  <link rel="stylesheet" href="./dist/output.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .contact-bg {
+      background-image:
+        radial-gradient(circle at 15% 25%, rgba(174, 229, 200, 0.35), transparent 42%),
+        radial-gradient(circle at 85% 15%, rgba(145, 210, 177, 0.28), transparent 38%),
+        linear-gradient(135deg, #f8fff9 0%, #ecf7ef 100%);
+    }
+  </style>
+</head>
+<body class="contact-bg min-h-screen font-body text-moss antialiased">
+  <header class="mx-auto max-w-6xl px-4 pt-6 sm:px-6 lg:px-8">
+    <nav class="rounded-2xl border border-emerald-100/80 bg-white/90 px-4 py-3 shadow-form backdrop-blur-sm sm:px-6">
+      <div class="flex items-center justify-between gap-4">
+        <a href="index.html" class="font-heading text-xl font-semibold tracking-wide">Greenden</a>
+        <div class="hidden items-center gap-8 text-sm font-semibold md:flex">
+          <a href="index.html" class="transition hover:text-fern">Home</a>
+          <a href="products.html" class="transition hover:text-fern">Products</a>
+          <a href="contact.html" class="text-fern">Contact</a>
+        </div>
+        <a href="products.html" class="hidden rounded-full bg-moss px-4 py-2 text-sm font-semibold text-white transition hover:bg-fern md:inline-block">Browse Plants</a>
+        <details class="md:hidden">
+          <summary class="cursor-pointer list-none rounded-full bg-moss px-4 py-2 text-sm font-semibold text-white">Menu</summary>
+          <div class="mt-3 space-y-2 rounded-xl border border-emerald-100 bg-white p-3 text-sm font-semibold shadow-form">
+            <a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-mint">Home</a>
+            <a href="products.html" class="block rounded-lg px-3 py-2 hover:bg-mint">Products</a>
+            <a href="contact.html" class="block rounded-lg bg-mint px-3 py-2 text-fern">Contact</a>
+          </div>
+        </details>
+      </div>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 pb-20 pt-12 sm:px-6 lg:px-8">
+    <section class="grid gap-10 lg:grid-cols-2">
+      <div class="space-y-6">
+        <p class="text-xs font-semibold uppercase tracking-[0.24em] text-fern">Contact Greenden</p>
+        <h1 class="font-heading text-3xl font-bold leading-tight sm:text-4xl">Connect with us for project support and learning guidance</h1>
+        <p class="max-w-xl text-base leading-relaxed text-moss/80">The contact page demonstrates structured forms, spacing, and readable typography in a responsive two-column layout. Every element is organized using Tailwind utility classes for maintainability.</p>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="rounded-2xl border border-emerald-100 bg-white/90 p-4 shadow-form">
+            <h2 class="font-heading text-lg font-semibold">Email</h2>
+            <p class="mt-2 text-sm text-moss/80">hello@greenden.com</p>
+          </div>
+          <div class="rounded-2xl border border-emerald-100 bg-white/90 p-4 shadow-form">
+            <h2 class="font-heading text-lg font-semibold">Phone</h2>
+            <p class="mt-2 text-sm text-moss/80">+1 555 018 221</p>
+          </div>
+          <div class="rounded-2xl border border-emerald-100 bg-white/90 p-4 shadow-form sm:col-span-2">
+            <h2 class="font-heading text-lg font-semibold">Studio</h2>
+            <p class="mt-2 text-sm text-moss/80">24 Greenway Avenue, Learning District</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="rounded-3xl border border-emerald-100 bg-white p-6 shadow-form sm:p-8" action="#" method="post">
+        <div class="space-y-5">
+          <div>
+            <label for="name" class="mb-2 block text-sm font-semibold">Full Name</label>
+            <input id="name" name="name" type="text" required class="w-full rounded-xl border border-emerald-200 bg-emerald-50/30 px-4 py-3 text-sm outline-none transition focus:border-fern focus:ring-2 focus:ring-emerald-100" placeholder="Enter your name" />
+          </div>
+
+          <div>
+            <label for="email" class="mb-2 block text-sm font-semibold">Email Address</label>
+            <input id="email" name="email" type="email" required class="w-full rounded-xl border border-emerald-200 bg-emerald-50/30 px-4 py-3 text-sm outline-none transition focus:border-fern focus:ring-2 focus:ring-emerald-100" placeholder="you@example.com" />
+          </div>
+
+          <div>
+            <label for="topic" class="mb-2 block text-sm font-semibold">Topic</label>
+            <select id="topic" name="topic" class="w-full rounded-xl border border-emerald-200 bg-emerald-50/30 px-4 py-3 text-sm outline-none transition focus:border-fern focus:ring-2 focus:ring-emerald-100">
+              <option>Project support</option>
+              <option>Product inquiry</option>
+              <option>Partnership</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message" class="mb-2 block text-sm font-semibold">Message</label>
+            <textarea id="message" name="message" rows="5" required class="w-full rounded-xl border border-emerald-200 bg-emerald-50/30 px-4 py-3 text-sm outline-none transition focus:border-fern focus:ring-2 focus:ring-emerald-100" placeholder="Write your message"></textarea>
+          </div>
+
+          <button type="submit" class="w-full rounded-full bg-moss px-6 py-3 text-sm font-semibold text-white transition hover:bg-fern">Send Message</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="border-t border-emerald-100 bg-white/85">
+    <div class="mx-auto max-w-6xl px-4 py-5 text-sm text-moss/75 sm:px-6 lg:px-8">
+      Greenden helps students practice modern responsive web design.
+    </div>
+  </footer>
+</body>
+</html>
